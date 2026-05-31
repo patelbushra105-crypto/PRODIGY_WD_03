@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#081b29,#0f3460);
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.game-card{
+    width:420px;
+    padding:35px;
+    text-align:center;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+h1{
+    color:white;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+#status{
+    color:#00e5ff;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.cell{
+    height:100px;
+    width:100px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    font-size:42px;
+    font-weight:bold;
+    transition:0.3s;
+    color:white;
+}
+
+.cell:hover{
+    transform:scale(1.05);
+    background:rgba(255,255,255,0.12);
+}
+
+.x{
+    color:#00e5ff;
+}
+
+.o{
+    color:#ff9800;
+}
+
+#restartBtn{
+    margin-top:25px;
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#2979ff;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#restartBtn:hover{
+    transform:translateY(-3px);
+    background:#1565c0;
+}
+
+.winner{
+    animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 5px #00e5ff;
+    }
+    to{
+        box-shadow:0 0 20px #00e5ff;
+    }
+}
